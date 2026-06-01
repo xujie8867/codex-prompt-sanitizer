@@ -1,0 +1,11 @@
+{
+  "name": "codex-prompt-sanitizer",
+  "version": "0.1.0",
+  "description": "Sanitize and normalize LLM prompts for safer downstream processing",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/index.test.js"
+  },
+  "license": "MIT"
+}
